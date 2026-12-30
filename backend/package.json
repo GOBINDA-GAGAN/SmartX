@@ -4,7 +4,7 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
-    "dev": "tsx watch src/server.ts",
+    "dev": "nodemon --watch src --ext ts --exec tsx src/server.ts",
     "build": "tsc",
     "start": "node dist/server.js",
     "lint": "eslint ."
@@ -14,6 +14,7 @@
     "dotenv": "^16.4.0",
     "express": "^5.0.0",
     "helmet": "^8.0.0",
+    "mongoose": "^9.14.1",
     "morgan": "^1.10.0",
     "zod": "^3.24.0"
   },
@@ -21,7 +22,8 @@
     "@types/cors": "^2.8.17",
     "@types/express": "^5.0.0",
     "@types/morgan": "^1.9.9",
-    "@types/node": "^22.0.0",
+    "@types/node": "^22.20.8",
+    "nodemon": "^3.1.15",
     "tsx": "^4.19.0",
     "typescript": "^5.7.0"
   }
