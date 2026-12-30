@@ -1,0 +1,144 @@
+
+@import url("https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700&family=Gelasio:ital,wght@0,600;1,600&family=Source+Code+Pro:wght@500&display=swap");
+
+@import "tailwindcss";
+
+@custom-variant dark (&:is(.dark *));
+
+/* =========================================
+   AFTERYOURCOLLEGE DESIGN SYSTEM
+   ========================================= */
+
+:root {
+  --primary: #141010;
+  --primary-container: #292524;
+  --secondary: #61615D;
+  --secondary-container: #E4DEDD;
+  --tertiary: #4B4644;
+  --tertiary-container: #E9E1DF;
+  --surface: #FDF8F7;
+  --surface-container: #F1EDEC;
+  --surface-bright: #FFFFFF;
+  --outline: #7F7572;
+  --error: #BA1A1A;
+  --background: #FDF8F7;
+  --error-container: #FCDDD8;
+  --inverse-primary: #CBC4C2;
+  --inverse-surface: #303030;
+  --outline-variant: #D0C5C2;
+  --text: #141010;
+  --muted: #716966;
+
+  --font-sans: "Commissioner", sans-serif;
+  --font-serif: "Gelasio", serif;
+  --font-mono: "Source Code Pro", monospace;
+
+  --radius: 0.75rem;
+}
+
+/* =========================================
+   DARK MODE
+   ========================================= */
+
+.dark {
+  --primary: #FDF8F7;
+  --primary-container: #E4DEDD;
+  --secondary: #CBC4C2;
+  --secondary-container: #4B4644;
+  --tertiary: #D0C5C2;
+  --tertiary-container: #292524;
+  --surface: #1B1717;
+  --surface-container: #292524;
+  --surface-bright: #303030;
+  --outline: #8D827F;
+  --error: #FFB4AB;
+  --background: #141010;
+  --error-container: #93000A;
+  --inverse-primary: #4B4644;
+  --inverse-surface: #F1EDEC;
+  --outline-variant: #4B4644;
+  --text: #FDF8F7;
+  --muted: #B8AEAB;
+}
+
+/* =========================================
+   TAILWIND V4 THEME
+   ========================================= */
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--text);
+
+  --color-primary: var(--primary);
+  --color-primary-container: var(--primary-container);
+
+  --color-secondary: var(--secondary);
+  --color-secondary-container: var(--secondary-container);
+
+  --color-tertiary: var(--tertiary);
+  --color-tertiary-container: var(--tertiary-container);
+
+  --color-surface: var(--surface);
+  --color-surface-container: var(--surface-container);
+  --color-surface-bright: var(--surface-bright);
+
+  --color-outline: var(--outline);
+  --color-outline-variant: var(--outline-variant);
+
+  --color-error: var(--error);
+  --color-error-container: var(--error-container);
+
+  --color-inverse-primary: var(--inverse-primary);
+  --color-inverse-surface: var(--inverse-surface);
+
+  --color-muted: var(--muted);
+
+  --font-sans: "Commissioner", sans-serif;
+  --font-serif: "Gelasio", serif;
+  --font-mono: "Source Code Pro", monospace;
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+/* =========================================
+   BASE STYLES
+   ========================================= */
+
+@layer base {
+  * {
+    @apply box-border border-outline-variant;
+  }
+
+  html {
+    @apply scroll-smooth;
+  }
+
+  body {
+    @apply min-h-screen min-w-[320px] bg-background text-foreground font-sans antialiased;
+  }
+
+  button {
+    @apply cursor-pointer;
+  }
+
+  button:focus-visible,
+  a:focus-visible {
+    @apply outline-2 outline-outline outline-offset-2;
+  }
+
+  a {
+    @apply text-inherit no-underline;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-sans;
+  }
+}

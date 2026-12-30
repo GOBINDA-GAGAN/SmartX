@@ -1,0 +1,180 @@
+
+{
+  "brand": {
+    "name": "AfterYourCollege",
+    "subtitle": "Post-Grad Study Hub",
+    "logo": "GraduationCap"
+  },
+  "actions": [
+    {
+      "id": "search",
+      "label": "Search",
+      "icon": "Search",
+      "shortcut": "Ctrl+K"
+    },
+    {
+      "id": "quick-add",
+      "label": "Quick Add",
+      "icon": "Plus",
+      "action": "quick-add"
+    }
+  ],
+  "sections": [
+    {
+      "id": "dashboard",
+      "title": "Dashboard",
+      "items": [
+        {
+          "id": "home",
+          "label": "Home",
+          "icon": "House",
+          "path": "/",
+          "type": "link"
+        },
+        {
+          "id": "my-learning",
+          "label": "My Learning",
+          "icon": "GraduationCap",
+          "path": "/my-learning",
+          "type": "link"
+        },
+        {
+          "id": "daily-planner",
+          "label": "Daily Planner",
+          "icon": "CalendarDays",
+          "path": "/daily-planner",
+          "type": "link"
+        },
+        {
+          "id": "reading-library",
+          "label": "Reading Library",
+          "icon": "BookOpen",
+          "path": "/reading-library",
+          "type": "link"
+        },
+        {
+          "id": "my-notes",
+          "label": "My Notes",
+          "icon": "NotebookPen",
+          "path": "/my-notes",
+          "type": "link"
+        },
+        {
+          "id": "bookmarks",
+          "label": "Bookmarks",
+          "icon": "Bookmark",
+          "path": "/bookmarks",
+          "type": "link"
+        },
+        {
+          "id": "progress",
+          "label": "Progress Tracker",
+          "icon": "ChartNoAxesCombined",
+          "path": "/progress",
+          "type": "link"
+        }
+      ]
+    },
+    {
+      "id": "learning-roadmaps",
+      "title": "Learning Roadmaps",
+      "items": [
+        {
+          "id": "fullstack",
+          "label": "Full Stack Dev",
+          "icon": "CodeXml",
+          "path": "/roadmaps/fullstack",
+          "type": "link",
+          "progress": 0
+        },
+        {
+          "id": "backend-roadmap",
+          "label": "Backend Engineering",
+          "icon": "Server",
+          "path": "/roadmaps/backend",
+          "type": "link",
+          "progress": 0
+        },
+        {
+          "id": "java-dsa",
+          "label": "Java & DSA",
+          "icon": "Network",
+          "path": "/roadmaps/java-dsa",
+          "type": "link",
+          "progress": 0
+        },
+        {
+          "id": "system-design",
+          "label": "System Design",
+          "icon": "Workflow",
+          "path": "/roadmaps/system-design",
+          "type": "link",
+          "progress": 0
+        },
+        {
+          "id": "ai-ml",
+          "label": "AI & Machine Learning",
+          "icon": "BrainCircuit",
+          "path": "/roadmaps/ai-ml",
+          "type": "link",
+          "progress": 0
+        },
+        {
+          "id": "devops-roadmap",
+          "label": "DevOps & Cloud",
+          "icon": "Cloud",
+          "path": "/roadmaps/devops",
+          "type": "link",
+          "progress": 0
+        }
+      ]
+    },
+    {
+      "id": "personal-workspace",
+      "title": "Personal Workspace",
+      "items": [
+        {
+          "id": "collections",
+          "label": "My Collections",
+          "icon": "FolderHeart",
+          "path": "/collections",
+          "type": "link"
+        },
+        {
+          "id": "saved-articles",
+          "label": "Saved Articles",
+          "icon": "FileText",
+          "path": "/saved-articles",
+          "type": "link"
+        },
+        {
+          "id": "interview-prep",
+          "label": "Interview Preparation",
+          "icon": "ClipboardCheck",
+          "path": "/interview-prep",
+          "type": "link"
+        },
+        {
+          "id": "projects",
+          "label": "Projects",
+          "icon": "FolderKanban",
+          "path": "/projects",
+          "type": "link"
+        },
+        {
+          "id": "revision-notes",
+          "label": "Revision Notes",
+          "icon": "BookMarked",
+          "path": "/revision-notes",
+          "type": "link"
+        }
+      ]
+    }
+  ],
+  "profile": {
+    "name": "Alok",
+    "role": "Learner",
+    "avatar": "/images/avatar.png",
+    "path": "/profile"
+  }
+}

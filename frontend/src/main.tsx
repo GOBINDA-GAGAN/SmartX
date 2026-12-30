@@ -1,0 +1,17 @@
+import React from "react";
+import ReactDOM from "react-dom/client";
+import { RouterProvider } from "react-router-dom";
+import { ThemeProvider } from "./contexts/ThemeContext";
+import { AppProvider } from "./contexts/AppContext";
+import { appRouter } from "./routes/app.routes";
+import "./index.css";
+
+ReactDOM.createRoot(document.getElementById("root")!).render(
+  <React.StrictMode>
+    <ThemeProvider>
+      <AppProvider>
+        <RouterProvider router={appRouter} />
+      </AppProvider>
+    </ThemeProvider>
+  </React.StrictMode>,
+);
